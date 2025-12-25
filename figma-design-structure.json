@@ -1,0 +1,91 @@
+{
+  "channelId": "f6cu0t27",
+  "projectName": "운세 분석 웹서비스",
+  "pages": [
+    {
+      "name": "Input Page",
+      "frames": [
+        {
+          "name": "Desktop - Input",
+          "width": 1440,
+          "height": 1024,
+          "backgroundColor": "linear-gradient(135deg, #667EEA 0%, #764BA2 100%)",
+          "components": [
+            {
+              "type": "container",
+              "name": "Form Container",
+              "width": 480,
+              "padding": 48,
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 16,
+              "boxShadow": "0 10px 15px -3px rgba(0,0,0,0.1)",
+              "alignment": "center"
+            }
+          ]
+        },
+        {
+          "name": "Mobile - Input",
+          "width": 375,
+          "height": 812,
+          "backgroundColor": "linear-gradient(135deg, #667EEA 0%, #764BA2 100%)"
+        }
+      ]
+    },
+    {
+      "name": "Result Page",
+      "frames": [
+        {
+          "name": "Desktop - Result",
+          "width": 1440,
+          "height": 1024,
+          "backgroundColor": "#FAFAFA"
+        },
+        {
+          "name": "Mobile - Result",
+          "width": 375,
+          "height": 812,
+          "backgroundColor": "#FAFAFA"
+        }
+      ]
+    }
+  ],
+  "designSystem": {
+    "colors": {
+      "primary": "#6366F1",
+      "primaryDark": "#4F46E5",
+      "primaryLight": "#818CF8",
+      "secondary": "#EC4899",
+      "background": "#FAFAFA",
+      "surface": "#FFFFFF",
+      "text": "#1F2937",
+      "textLight": "#6B7280",
+      "border": "#E5E7EB",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444"
+    },
+    "typography": {
+      "fontFamily": "Pretendard, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR'",
+      "heading1": { "size": 32, "weight": "Bold" },
+      "heading2": { "size": 24, "weight": "Bold" },
+      "body": { "size": 16, "weight": "Regular" },
+      "small": { "size": 14, "weight": "Regular" },
+      "label": { "size": 14, "weight": "SemiBold" }
+    },
+    "spacing": {
+      "xs": 4,
+      "sm": 8,
+      "md": 16,
+      "lg": 24,
+      "xl": 32,
+      "xxl": 48
+    },
+    "borderRadius": {
+      "sm": 4,
+      "md": 8,
+      "lg": 12,
+      "xl": 16
+    }
+  }
+}
+
